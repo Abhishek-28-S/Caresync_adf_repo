@@ -34,8 +34,6 @@
 			{
 				"name": "Set Start Time",
 				"type": "SetVariable",
-				"state": "Inactive",
-				"onInactiveMarkAs": "Succeeded",
 				"dependsOn": [],
 				"policy": {
 					"secureOutput": false,
@@ -53,8 +51,6 @@
 			{
 				"name": "Source to Landing Ingestion",
 				"type": "Copy",
-				"state": "Inactive",
-				"onInactiveMarkAs": "Succeeded",
 				"dependsOn": [
 					{
 						"activity": "Read Table Details",
@@ -118,6 +114,10 @@
 						"parameters": {
 							"Container": {
 								"value": "@concat(\n  activity('Read Table Details').output.firstRow.source_system,\n  '/',\n  activity('Read Table Details').output.firstRow.source_table_name,\n  '/',\n   variables('Start Time')\n\n)",
+								"type": "Expression"
+							},
+							"Folder": {
+								"value": "@activity('Read Table Details').output.firstRow.bronze_table_name",
 								"type": "Expression"
 							}
 						}
