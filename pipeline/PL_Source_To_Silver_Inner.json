@@ -190,7 +190,7 @@
 							"value": "@coalesce(activity('Read Tables Details').output.firstRow.merge_keys, '')",
 							"type": "Expression"
 						},
-						"load_types": {
+						"load_type": {
 							"value": "@activity('Read Tables Details').output.firstRow.load_type",
 							"type": "Expression"
 						}
