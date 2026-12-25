@@ -292,6 +292,8 @@
 						{
 							"name": "Store Water mark value",
 							"type": "SetVariable",
+							"state": "Inactive",
+							"onInactiveMarkAs": "Succeeded",
 							"dependsOn": [
 								{
 									"activity": "Read Water mark",
@@ -308,7 +310,7 @@
 							"typeProperties": {
 								"variableName": "Water Mark Value",
 								"value": {
-									"value": "@activity('Read Water mark').output.firstRow.Water Mark Value",
+									"value": "@activity('Read Water mark').output.firstRow.watermark_value",
 									"type": "Expression"
 								}
 							}
