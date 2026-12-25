@@ -290,7 +290,7 @@
 							}
 						},
 						{
-							"name": "Srore Water mark value",
+							"name": "Store Water mark value",
 							"type": "SetVariable",
 							"dependsOn": [
 								{
